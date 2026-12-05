@@ -1,54 +1,64 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=EDE5F6&height=150&section=header&text=Gargi%20Thapliyal&fontSize=40&fontColor=85729D&animation=fadeIn" width="100%"/>
+## ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
+# welcome to my little corner
+### ୨ৎ GARGI THAPLIYAL ୨ৎ
 
-˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
+*ੈ✩‧₊˚ a little world of creativity, curiosity & code ˚₊‧✩
 
-### welcome to my little corner of the internet ♡
-
-*somewhere between creativity, curiosity & code*
-
-୨୧ ─────────────── ୨୧
-
-🌷 ⋆｡°✩ 🦢 ✩°｡⋆ 🪻
+✿　⋆｡°✩　🦢　✩°｡⋆　✿
 
 </div>
 
-### ୨ৎ a little about me
-
-♡ computer science student
-
-♡ creative mind with a love for technology
-
-♡ exploring design, code & everything in between
-
-♡ collecting ideas and turning them into little creations
-
-♡ forever learning, dreaming & creating
+---
 
 <div align="center">
 
-˚₊‧꒰ა ✧ ໒꒱ ‧₊˚
+## ✧ about me ✧
 
-### currently in my creating era
+</div>
 
-🎀 learning new things
+<p align="center">
+  ♡ computer science student<br>
+  ♡ a creative mind with a love for technology<br>
+  ♡ exploring design, code & everything in between<br>
+  ♡ collecting ideas and turning them into little creations
+</p>
 
-🪞 exploring creative possibilities
+<div align="center">
 
-☁️ romanticising the process
+˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
 
-🌱 growing one little step at a time
+## ୨ৎ currently in my creating era ୨ৎ
 
-୨୧ ─────────────── ୨୧
+</div>
 
-### a little note
+<p align="center">
+  🎀 learning something new<br>
+  🪞 exploring creative possibilities<br>
+  ☁️ dreaming up little ideas<br>
+  🪻 growing, creating & figuring things out
+</p>
 
-*creating my own little world, one idea at a time.*
+---
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=EDE5F6&height=90&section=footer" width="100%"/>
+<div align="center">
 
-♡ thanks for being here ♡
+## ✿ a little collection of things i love ✿
+
+♡ creativity　♡ technology　♡ design
+
+♡ pretty details　♡ new ideas　♡ little experiments
+
+<br>
+
+*somewhere between logic and imagination.*
+
+˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
+
+## thank you for stopping by!
+
+<sub>made with curiosity & a little bit of magic ⋆౨ৎ˚⟡˖</sub>
 
 </div>
