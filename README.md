@@ -1,66 +1,54 @@
 
 <div align="center">
 
-  <h2>୨ৎ welcome to my little corner of the internet ୨ৎ</h2>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=EDE5F6&height=150&section=header&text=Gargi%20Thapliyal&fontSize=40&fontColor=85729D&animation=fadeIn" width="100%"/>
 
-  <p><i>building things, collecting ideas & creating little things that matter ♡</i></p>
+˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=F3E5E8&height=120&section=header&text=Gargi%20Thapliyal&fontSize=38&fontColor=765B68&animation=fadeIn" width="100%"/>
+### welcome to my little corner of the internet ♡
 
-  ✿ she/her · computer science student · creative soul ✿
+*somewhere between creativity, curiosity & code*
+
+୨୧ ─────────────── ୨୧
+
+🌷 ⋆｡°✩ 🦢 ✩°｡⋆ 🪻
 
 </div>
-
----
 
 ### ୨ৎ a little about me
 
-- 🎀 B.Tech student in Computer Science
-- 💻 Interested in software development, AI & technology
-- 🪞 Exploring UI/UX design and creative direction
-- 🌷 Learning to combine technology with visual storytelling
-- ☁️ Currently learning, experimenting and building projects
+♡ computer science student
 
----
+♡ creative mind with a love for technology
 
-### ✧ things i work with
+♡ exploring design, code & everything in between
 
-**Languages**
+♡ collecting ideas and turning them into little creations
 
-`C++` `Python` `Java` `HTML` `CSS` `JavaScript`
-
-**Interests**
-
-`Artificial Intelligence` `Machine Learning` `Web Development` `UI/UX Design` `Creative Design`
-
-
----
-
-### ✿ little things i've built
-
-| Project | Description |
-|---|---|
-| [Sentiment Analysis](https://github.com/gargii01/sentiment-analysis-on-texts-) | Text sentiment classification using NLP |
-| [Ultimate Emoji Tic Tac Toe](https://github.com/gargii01/ultimate-emoji-tic-tac-toe) | A fun emoji-based game |
-
----
-
-### ୨ৎ currently exploring
-
-- Building creative web experiences
-- UI/UX and visual design
-- AI-powered development tools
-- Turning random ideas into real projects
-
----
+♡ forever learning, dreaming & creating
 
 <div align="center">
 
-  ✧･ﾟ: *✧･ﾟ:* 
+˚₊‧꒰ა ✧ ໒꒱ ‧₊˚
 
-  <i>still learning, still creating, still becoming.</i>
+### currently in my creating era
 
-  ♡ thanks for stopping by ♡
+🎀 learning new things
+
+🪞 exploring creative possibilities
+
+☁️ romanticising the process
+
+🌱 growing one little step at a time
+
+୨୧ ─────────────── ୨୧
+
+### a little note
+
+*creating my own little world, one idea at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=EDE5F6&height=90&section=footer" width="100%"/>
+
+♡ thanks for being here ♡
 
 </div>
-
