@@ -1,8 +1,6 @@
 
 <div align="center">
-
-## ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
-# welcome to my little corner
+# ˚₊‧꒰ა welcome to my little corner ໒꒱ ‧₊˚
 
 *ੈ✩‧₊˚ a little world of creativity, curiosity & code ˚₊‧✩
 
