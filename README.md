@@ -3,7 +3,6 @@
 
 ## ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
 # welcome to my little corner
-### ୨ৎ GARGI THAPLIYAL ୨ৎ
 
 *ੈ✩‧₊˚ a little world of creativity, curiosity & code ˚₊‧✩
 
@@ -19,12 +18,12 @@
 
 </div>
 
-<p align="center">
-  ♡ computer science student<br>
-  ♡ a creative mind with a love for technology<br>
-  ♡ exploring design, code & everything in between<br>
-  ♡ collecting ideas and turning them into little creations
-</p>
+- ♡ computer science student
+- ♡ a creative mind with a love for technology
+- ♡ exploring design, code & everything in between
+- ♡ collecting ideas and turning them into little creations
+
+---
 
 <div align="center">
 
@@ -34,30 +33,20 @@
 
 </div>
 
-<p align="center">
-  🎀 learning something new<br>
-  🪞 exploring creative possibilities<br>
-  ☁️ dreaming up little ideas<br>
-  🪻 growing, creating & figuring things out
-</p>
+- 🎀 learning something new
+- 🪞 exploring creative possibilities
+- ☁️ dreaming up little ideas
+- 🪻 growing, creating & figuring things out
 
 ---
 
 <div align="center">
 
-## ✿ a little collection of things i love ✿
-
-♡ creativity　♡ technology　♡ design
-
-♡ pretty details　♡ new ideas　♡ little experiments
-
-<br>
+˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
 
 *somewhere between logic and imagination.*
 
-˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
-
-## thank you for stopping by!
+<br>
 
 <sub>made with curiosity & a little bit of magic ⋆౨ৎ˚⟡˖</sub>
 
